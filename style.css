@@ -1,0 +1,20 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+#gameCanvas {
+  display: block;
+}
+#hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: gold;
+  font-weight: bold;
+}
+.watermark {
+  opacity: 0.6;
+}
